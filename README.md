@@ -1,6 +1,6 @@
 # Pinky Wombat
 
-A private, offline period and cycle tracker for Android. This repository only publishes the app's signed
+A period and cycle tracker for Android. This repository only publishes the app's signed
 releases; the source code is not here.
 
 ## Install
