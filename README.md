@@ -1,3 +1,5 @@
+> **Moved:** new releases are published at https://github.com/wombatsoft81/Pinky-Wombat. Installed apps move there by themselves with their next update; this repository gets one last release and then stops.
+
 # Pinky Wombat
 
 A period and cycle tracker for Android. This repository only publishes the app's signed
